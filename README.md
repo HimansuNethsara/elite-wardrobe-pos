@@ -52,11 +52,11 @@
 
 | Login Screen | Admin Dashboard |
 | :---: | :---: |
-| <img src="assets/login-screen.png" alt="Login"> | <img src="assets/store-role-screen.png" alt="Dashboard"> |
+| <img src="assets/login-screen.png" alt="Login"> | <img src="assets/stores-role-screen.png" alt="Dashboard"> |
 
 | Product Management | Employee Management |
 | :---: | :---: |
-| <img src="assets/product-management-screen.png" alt="Products"> | <img src="assets/employee-management-screen.png" alt="Employees"> |
+| <img src="assets/product-management-screen.png" alt="Products"> | <img src="assets/employee-managament-screen.png" alt="Employees"> |
 
 ## 🏗️ System Architecture
 
