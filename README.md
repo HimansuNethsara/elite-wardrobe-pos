@@ -48,6 +48,16 @@
 | **Utilities** | Jackson (JSON), JCalendar, Swing Toast Notifications |
 | **Build Tool** | Apache Ant (NetBeans) |
 
+## 📸 System Showcase
+
+| Login Screen | Admin Dashboard |
+| :---: | :---: |
+| <img src="assets/login-screen.png" alt="Login"> | <img src="assets/store-role-screen.png" alt="Dashboard"> |
+
+| Product Management | Employee Management |
+| :---: | :---: |
+| <img src="assets/product-management-screen.png" alt="Products"> | <img src="assets/employee-management-screen.png" alt="Employees"> |
+
 ## 🏗️ System Architecture
 
 The project is a **monolithic desktop application** utilizing a Swing MVC-style architecture:
@@ -67,6 +77,19 @@ The application utilizes a highly relational MySQL schema (`elite_wardrobe`). Ke
 - **Sales:** `invoice`, `invoice_item`, `payment_method`, `discount`
 - **Loyalty:** `customer`, `loyalty_point_transaction`
 - **Suppliers:** `supplier`, `supplier_type`, `company`
+
+**Entity-Relationship Diagram (Quadrants):**
+*(Hover or click to view the full schema)*
+<p align="center">
+  <img src="assets/left-top-er-diagram.png" width="49%" alt="ER Diagram Left Top">
+  <img src="assets/right-top-er-diagram.png" width="49%" alt="ER Diagram Right Top">
+</p>
+<p align="center">
+  <img src="assets/left-bottom-er-diagram.png" width="49%" alt="ER Diagram Left Bottom">
+  <img src="assets/right-bottom-er-diagram.png" width="49%" alt="ER Diagram Right Bottom">
+</p>
+
+> *Note: The raw database design file (`.mwb`) and SQL schema (`.sql`) can be found in the `database/` folder of this repository.*
 
 ## 🚀 Known Limitations & Future Enhancements
 
