@@ -58,7 +58,7 @@
 
 | Product Management | Employee Management |
 | :---: | :---: |
-| <img src="assets/product-management-screen.png" alt="Products"> | <img src="assets/employee-management-screen.png" alt="Employees"> |
+| <img src="assets/product-management-screen.png" alt="Products"> | <img src="assets/employee-managament-screen.png" alt="Employees"> |
 
 ## 📊 Feature Status
 
