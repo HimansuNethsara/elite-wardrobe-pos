@@ -78,9 +78,9 @@
 The project is a **monolithic desktop application** utilizing a Swing MVC-style architecture:
 
 1. **UI Layer:** NetBeans-generated Swing frames (launched via `gui.SignInWindown`) capture user input and trigger event handlers.
-2. **Data Access Layer:** A centralized JDBC utility (`MySQL21`) manages database connections and executes SQL queries. Database operations are handled through direct JDBC calls using dynamically constructed SQL statements.
+2. **Data Access Layer:** A centralized JDBC utility (`model.MySQL21`) manages database connections and executes SQL queries. Database operations are handled through direct JDBC calls using dynamically constructed SQL statements.
 3. **Reporting Pipeline:** Swing table data is converted directly using a `JRTableModelDataSource` and sent to `.jasper` templates to generate dynamic PDF reports and invoices.
-4. **Session State:** Employee identity and role are managed via static in-memory fields during the application lifecycle.
+4. **Session State:** The logged-in employee's email is stored in a static in-memory field, while the role is passed directly to the dashboard UI to manage navigation visibility.
 
 ## 🗄️ Database Schema
 
@@ -122,7 +122,7 @@ Key entities include:
 
 ### Database Setup
 1. Import the SQL file located in the `database/` folder. *(Note: The script automatically creates the `elite_wardrobe` database).*
-2. Configure the database connection credentials in `Model/MySQL21.java`.
+2. Configure the database connection credentials in `model/MySQL21.java`.
 
 ### Running the Application
 1. Clone or download this repository.
